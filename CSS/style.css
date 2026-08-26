@@ -1,0 +1,493 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    box-sizing: border-box;
+}
+
+/* Home section */
+
+.wrapper{
+    width: 100%;
+    height: auto;
+    min-height: 300px;
+    padding: 0;
+}
+.slide{
+    width: 100%;
+    height: 650px;
+    position: relative;
+    background-image: url(../images/bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+.header{
+    display: flex;
+    justify-content: space-between;    
+    align-items: center;
+    background-color: rgba(255, 254, 254, 0.7);
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 20px 66px;
+} 
+.header .logo{
+    font-size: 40px;
+    float: left;
+}
+.header .logo a{
+    text-decoration: none;
+    color: #000;
+    font-family: "Pacifico";
+}
+.header .menu{
+    float:right;
+}
+.header .menu ul li{
+    list-style: none;
+    display: inline-block;
+}
+.header .menu ul li a{
+    display: block;
+    padding: 10px;
+    color: #000;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 20px;
+}
+.slideTitle{
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+.slideTitle h1{
+    font-size: 50px;
+    text-transform: capitalize;
+}
+.slideTitle p{
+    font-size: 20px;
+}
+
+/* About Section */
+
+.content{
+    padding: 50px 40px;
+    z-index: 0;
+}
+.content-title{
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    padding-inline-start: 35px 0;
+    text-transform: capitalize;
+}
+.content-title h2{
+    font-size: 48px;
+    color: #333;
+    padding: 40px 0 0 0;
+}
+.content-title .border span{
+    display: inline-block;
+    height: 12px;
+    width: 12px;
+    background-color: #9aabcf;
+    margin: 0 10px 20px 0;
+    border-radius: 100px;
+}
+p.content-desc{
+    font-size: 18px;
+    color: #393838;
+    max-width: 60%;
+    padding: 5px;
+    margin-left: 20%;
+    display: inline-block;
+    text-align: center;
+
+}
+.skill-section{
+    display: flex ;
+    padding: 55px 0;
+    justify-content: space-between;
+    align-items: center;
+}
+.skill-section .skill-img{
+    width: 50%;
+}
+.skill-section .skill-img img{
+    width: 100%;
+}
+.skill-section .skill-content{
+    margin-top: 30px;
+    width: 45%;
+}
+.skill-content h3.skill-title{
+    font-size: 20px;
+    color: #393838;
+    font-weight: 500;
+    float: left;
+    width: 100%;
+    text-transform: capitalize;
+}
+.skills{
+    width: 100%;
+    float: left;
+    padding-top: 15px;
+    text-transform: capitalize;
+}
+.skills i{
+    color: #393939;
+    float: left;
+    clear: both;
+}
+.skills span{
+    width: 100%;
+    height: 25px;
+    border: 1px solid #9aabcf ;
+    display: inline-block;
+    margin-top: 7px;
+}
+.skills span abbr{
+    display: inline-block;
+    width: 70%;
+    height: 25px;
+    background-color: #9aabcf;
+}
+.skills.efficiency span abbr{
+    width: 85%;
+}
+.skills.effectiveness span abbr{
+    width: 95%;
+}
+.skills.computer span abbr{
+    width: 75%;
+}
+
+/* services section */
+
+.services{
+    background-color: #e5e9ef;
+}
+.service{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    color: #393839;
+
+}
+.column.col2{
+    margin: 0 4%;
+}
+.column i.fa{
+    font-size: 40px;
+}
+.column i:hover.fa{
+    color: #9aabcf;
+}
+.column h4{
+    font-size: 20px;
+    text-transform: capitalize;
+    padding-top: 10px;
+    color: #9aabcf;
+}.column h4:hover{
+    color: #0c0c0c;
+}
+.column p{
+    padding-top: 10px;
+}
+
+/* team */
+.ourteam{
+    background-color: #efefc8;
+}
+.team{
+    padding: 20px 40px;
+}
+.employer{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-top: 30px;
+}
+.employer-images img{
+    width: 400px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.employer-detail, 
+.images-left{
+    margin-left: 30px;
+}
+.employer-detail h3{
+    font-size: 30px;
+    font-weight: bold;
+}
+.employer-detail h4{
+    color: #9aabcf;
+    margin-top: -5px;
+    margin-bottom: 5px;
+}
+.employer-detail p{
+    font-size: 20px;
+    text-align: justify;
+}
+
+/* contact us */
+
+.map{
+    margin: 35px 0 0 0;
+}
+.footer{
+    padding: 50px;
+}
+.footer .icons-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.footer .icons-container .icons i.fa{
+    font-size: 20px;
+    color: #393838;
+}
+.footer .icons-container .icons h3{
+    font-size: 20px;
+    text-transform: capitalize;
+}
+.footer .share{
+    text-align: center;
+    padding: 30px 0;
+}
+.footer .share a.fab{
+    color:#393838 ;
+    font-size: 30px;
+    text-decoration: none;
+    margin-left: 20px;
+}
+.footer .credit{
+    text-align: center;
+}
+.footer .credit span:hover{
+    color: #393838;
+}
+
+
+/* Responsiveness */
+
+@media (max-width:1107px){
+.slideTitle h1{
+    font-size: 45px;
+}
+.slideTitle p{
+    font-size: 16px;
+} 
+.employer-detail p{
+    font-size: 17px;
+}
+}
+
+@media (max-width:1000px){
+.header h1.logo{
+    font-size: 35px;
+}
+.content-title h2{
+    font-size: 40px;
+}
+.slideTitle p{
+    font-size: 14px;
+}
+.employer-detail h3{
+    font-size: 25px;
+}
+}
+
+@media (max-width: 868px){
+    .ourteam{
+       padding: 0; 
+    }
+    .employer{
+        flex-direction: column;
+    }
+    .employer-images img{
+      width: 300px;   
+      height: 250px;
+    }
+    .employer-detail, 
+    .images-left{
+        margin-left: 0;
+    }
+    .employer-detail h3{
+        font-size: 20px;
+        padding: 20px 0 8px 0;
+    }
+    .employer-detail p{
+        font-size: 15px;
+    }
+}
+
+@media (max-width:800px){
+.header h1.logo{
+    font-size: 30px;
+}
+.header .menu ul li a{
+    font-size: 17px;
+}.content-title h2{
+    font-size: 35px;
+}
+.slideTitle h1{
+    font-size: 40px;
+}
+.column h4{
+    font-size: 18px;
+}
+.column p{
+    font-size: 15px;
+}
+.icons-container .icons{
+    font-size: 14px;
+}
+.map{
+    margin-top: -10px;
+}
+.footer .icons-container .icons h3{
+    font-size: 18px;
+}
+.footer .share a.fab{
+    font-size: 24px;
+}
+.share .credit{
+    font-size: 16px;
+}
+
+}
+
+@media (max-width:700px){
+.header .menu ul li a{
+    font-size: 15px; 
+}
+.content-title{
+    font-size: 40px;
+}
+.slideTitle h1{
+    font-size: 35px;
+}
+p.content-desc{
+    font-size: 17px;
+}
+.column i.fa{
+    font-size: 35px;
+}
+.column h4{
+    font-size: 17px;
+}
+}
+
+
+ @media(max-width:600px) {
+    .header{
+        padding: 10px 20px;    
+        position: relative;    
+    }
+    .header .logo{
+        font-size: 25px;
+    }
+    .header .menu ul li a{
+        font-size: 14px;
+        padding: 5px;
+    }     
+    .slideTitle h1{
+        font-size: 35px;
+    }
+    .slideTitle p{
+        font-size: 14px;
+    } 
+    .content{
+        margin-top: -30px;
+    }
+    p.content-desc{
+        font-size: 16px;
+        margin-top: -15px;
+        max-width: 70%;
+        padding: 5px;
+        margin-left: 15%;
+        display: inline-block;
+        text-align: center;
+    }
+    .skill-img{
+        width: 50%;
+    }
+    .skill-section{
+        flex-direction: column;
+    }
+    .skill-section .skill-img{
+        width: 100%;
+    }
+    .skill-section .skill-content{
+        width: 100%;
+    }
+    .service{
+        flex-direction: column;
+    }
+    .content-title h2{
+        font-size: 40px;
+    }
+    .column{
+        margin-bottom: 30px;
+    }
+    .col3{
+        margin-top: 30px;
+    }
+    .content-title h2{
+        font-size: 35px;
+    }
+    .team{
+        padding: 5px 10px;
+        margin-top: -40px;
+    }
+    .employer{
+        flex-direction: column;
+    }
+    .employer-images img{
+        width: 200px;
+        height: 200px;
+        border-radius: 100px;
+    }
+    .employer-detail h3{
+        font-size: 20px;
+    }
+    .employer-detail h4{
+        font-size: 15px;
+    }
+    .employer-detail p{
+        font-size: 16px;
+    }
+    .content-title h2{
+        font-size: 30px;
+    }
+    .map{
+        margin-top: -10px;
+        width: 100%;
+    }
+    .footer{
+        padding: 30px;
+    }
+    .footer .share a.fab{
+        font-size: 15px;
+    }
+    .footer .credit{
+        margin-top: -10px;
+    }
+}     
+
+@media (max-width:500px){
+    .header .menu ul li{
+        display:none
+    }
+}
